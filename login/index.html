@@ -67,7 +67,8 @@ body:has(#entrada){margin:0;background:light-dark(#fff,#1b0f13);color:light-dark
 <div class="en-c"><label for="prSenha">Nova senha</label><div class="en-s"><input id="prSenha" name="nova" type="password" autocomplete="new-password" minlength="10" maxlength="200" required aria-describedby="prD"><button type="button" data-mostra="prSenha" aria-label="Mostrar senha" aria-pressed="false">Mostrar</button></div><small id="prD">Pelo menos 10 caracteres. Não repita a senha do seu e-mail.</small></div>
 <div class="en-c"><label for="prSenha2">Repita a senha</label><div class="en-s"><input id="prSenha2" name="nova2" type="password" autocomplete="new-password" minlength="10" maxlength="200" required><button type="button" data-mostra="prSenha2" aria-label="Mostrar senha" aria-pressed="false">Mostrar</button></div></div><button class="en-b">Criar acesso</button></form><button type="button" class="en-elo" data-ir="entrar">Voltar</button></div>
 <div id="v-verificar" hidden><h1 tabindex="-1">Confirme seu e-mail</h1><p>Se este e-mail pode ser usado, uma mensagem foi enviada para <b id="veEmail"></b>. Abra e toque no link. Só confirme se foi você que pediu.</p><button type="button" class="en-b" id="veJa">Já confirmei</button><button type="button" class="en-g" id="veDe" style="margin-top:10px">Reenviar mensagem</button><button type="button" class="en-elo" data-sair>Voltar para o início</button></div>
-<div id="v-negado" hidden><h1 tabindex="-1">Seu acesso ainda não foi liberado</h1><p>Você entrou como <b id="neEmail"></b>. Peça ao administrador para cadastrar este e-mail. Quando ele liberar, esta tela abre sozinha.</p><button type="button" class="en-b" data-sair>Sair</button></div>
+<div id="v-negado" hidden><h1 tabindex="-1">Seu acesso ainda não foi liberado</h1><p>Você entrou como <b id="neEmail"></b>. Peça ao administrador para cadastrar este e-mail. Quando ele liberar, esta tela abre sozinha.</p>
+<p id="neMotivo" class="en-av"></p><button type="button" class="en-b" data-sair>Sair</button></div>
 </div></main></div>
 <dialog id="siAviso" class="si-d" aria-labelledby="siT"><h2 id="siT">Você ainda está aí?</h2><p>Por segurança, a sessão termina em <b id="siTempo">60</b> segundos. O que não foi salvo se perde.</p><div><button type="button" class="si-p" id="siFica">Continuar</button><button type="button" id="siSai">Sair agora</button></div></dialog>
 <template id="moldeBackup"><div class="si-bk"><span id="bkT" role="status"></span><button type="button" id="bkF">Fazer backup</button><button type="button" id="bkR">Restaurar arquivo</button><input type="file" id="bkA" accept=".json" hidden aria-label="Arquivo de backup"></div><dialog id="bkD" class="si-d" aria-labelledby="bkH"><h2 id="bkH">Restaurar este arquivo?</h2><p id="bkResumo"></p><p id="bkTrocaT"></p><ul id="bkTroca" tabindex="0" aria-labelledby="bkTrocaT" hidden></ul><p>Campo vazio ou saldo zero no arquivo não apaga o que está preenchido, e nada do sistema é apagado. Na dúvida, faça um backup antes.</p><div><button type="button" class="si-p" id="bkSim">Restaurar</button><button type="button" id="bkNao">Cancelar</button></div></dialog></template>
@@ -258,6 +259,6 @@ dialog{border-radius:22px;padding:28px;box-shadow:0 24px 70px #2415194d;opacity:
 <dialog id="dlg"></dialog><dialog id="dlgN"></dialog><div id="toast" role="status" hidden></div>
 </template>
 <script src="config.js"></script>
-<script src="sistema.js?v=760321ef15"></script>
+<script src="sistema.js?v=a0a1159494"></script>
 </body>
 </html>
