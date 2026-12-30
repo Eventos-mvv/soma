@@ -6,3 +6,8 @@ Backup*
 *.csv
 *.rules
 *.gs
+.env
+.env.*
+*.pem
+*.key
+*adminsdk*
