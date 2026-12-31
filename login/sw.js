@@ -1,7 +1,7 @@
 // Deixa o sistema instalável e abre a tela mesmo com internet ruim.
 // Guarda SÓ os arquivos do programa, listados abaixo. Lançamentos, login e qualquer outra
 // resposta nunca passam por aqui nem ficam no aparelho.
-const BASE = new URL('./', self.location).href, PREFIXO = 'pontos ' + BASE + ' ', CAIXA = PREFIXO + '53df47fad99e';
+const BASE = new URL('./', self.location).href, PREFIXO = 'pontos ' + BASE + ' ', CAIXA = PREFIXO + 'a56d55dd154f';
 const ARQUIVOS = ['', 'config.js', 'sistema.js', 'app.js', 'app.webmanifest', 'icones/icone-192.png', 'bibliotecas/xlsx.full.min.js', 'bibliotecas/exceljs.min.js'];
 const chave = u => { const x = new URL(u); if (x.href.split(/[?#]/)[0] === BASE + 'index.html') return BASE; return x.origin + x.pathname };
 const MEUS = new Set(ARQUIVOS.map(a => BASE + a));
